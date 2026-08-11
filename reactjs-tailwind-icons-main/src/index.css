@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-caveat: "Caveat", cursive;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000000;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    180deg,
+    #fffaf0 0%,
+    #fff5d9 45%,
+    #ffe8a8 100%
+  );
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
